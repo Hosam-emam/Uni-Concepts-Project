@@ -1,0 +1,7 @@
+[project]
+name = "game-of-life-paradigms"
+version = "0.1.0"
+description = "Conway's Game of Life implemented with functional and imperative paradigms, featuring a Tkinter GUI."
+readme = "GEMINI.md"
+requires-python = ">=3.12"
+dependencies = []
